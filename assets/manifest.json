@@ -1,0 +1,15 @@
+{
+  "name": "Day Trader PRO v18.10 \u2014 Index Options Web Studio",
+  "short_name": "DT Pro v18.10",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060b16",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/assets/app_logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

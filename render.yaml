@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: day-trader-pro-web
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --workers 1 --threads 8 --timeout 120 --bind 0.0.0.0:$PORT wsgi:app
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: DT_ADMIN_USER
+        value: trader
+      - key: DT_ADMIN_PASS
+        sync: false
+      - key: DT_ADMIN_PIN
+        sync: false
+      - key: DT_AUTO_LOCK_MIN
+        value: "30"
